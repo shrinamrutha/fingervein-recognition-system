@@ -1,8 +1,3 @@
-Great ✅
-Here’s the **enhanced GitHub README.md** version with **badges** and an **architecture diagram section** so it looks polished and professional.
-
----
-
 # Finger Vein Recognition System
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
